@@ -1,6 +1,6 @@
 use chrono::{Local, NaiveTime, TimeDelta};
 use log::info;
-use rand::Rng;
+use rand::RngExt;
 
 use crate::config::AppConfig;
 use crate::daka::{DakaOutcome, DakaService};
